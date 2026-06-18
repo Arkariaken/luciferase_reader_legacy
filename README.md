@@ -19,7 +19,7 @@ conda activate pyluc_env
 python PyLuc_Run_v1.8.py
 ```
 
-Or open `PyLuc_Run_v1.8.py` in an IDE (e.g. Spyder) and run it from there.
+Or open `PyLuc_Run_v1.8.py` in an IDE (e.g. VSCode) and run it from there.
 
 ## Usage
 
